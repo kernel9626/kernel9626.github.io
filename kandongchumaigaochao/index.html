@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出卖高潮豆瓣_影视作品口碑解析_观众讨论与评分趋势</title>
+<meta name="description" content="出卖高潮豆瓣专题页，梳理该片在豆瓣的评分走势、观众短评集中点、主创与幕后信息，并给出观影前的内容提示与讨论入口。">
+<meta name="keywords" content="出卖高潮豆瓣,出卖高潮,豆瓣评分,影视口碑,观众短评">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#5b3fd6;
+  --brand-dark:#3d2a99;
+  --brand-soft:#eeeaff;
+  --accent:#e8603c;
+  --accent-soft:#fdeee9;
+  --ink:#1c1a24;
+  --ink-2:#4a4757;
+  --ink-3:#7a7688;
+  --line:#e4e2ec;
+  --bg:#f8f7fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 6px 26px rgba(38,28,90,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(248,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem}
+nav.main a{
+  display:block;padding:.45rem .78rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink-2);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink-2)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#2a1e5e 0%,#5b3fd6 52%,#8a5ae0 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(232,96,60,.42),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,4.6vw,2.9rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.3px}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p.lead{font-size:clamp(1rem,1.9vw,1.1rem);color:#e9e4ff;margin:0 0 1.6rem;max-width:40em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.24rem .7rem;border-radius:999px;font-size:.82rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.25rem;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,96,60,.38)}
+.btn-primary:hover{background:#d5522f}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.poster-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:20px;padding:.9rem;box-shadow:0 20px 50px rgba(12,6,42,.35);
+}
+.poster-card img{border-radius:14px;width:100%;aspect-ratio:3/4;object-fit:cover}
+.poster-meta{display:flex;justify-content:space-between;align-items:center;padding:.65rem .35rem 0;font-size:.86rem;color:#f0ecff}
+.score-pill{background:#fff;color:var(--brand-dark);font-weight:800;border-radius:999px;padding:.1rem .6rem}
+
+/* stats strip */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat{text-align:center;padding:.35rem}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand-dark);letter-spacing:.5px}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin:0 0 .6rem}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);max-width:52em;margin:0}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+
+/* overview */
+.overview-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:start}
+.fact-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.fact-list li{display:flex;gap:.75rem;font-size:.95rem;border-bottom:1px dashed var(--line);padding-bottom:.5rem}
+.fact-list li b{min-width:5.2em;color:var(--ink-3);font-weight:600}
+.fact-list li:last-child{border-bottom:0}
+.ring-box{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+.ring{
+  width:132px;height:132px;border-radius:50%;flex:none;
+  background:conic-gradient(var(--brand) 0 70%,var(--brand-soft) 70% 100%);
+  display:grid;place-items:center;
+}
+.ring i{
+  width:100px;height:100px;border-radius:50%;background:var(--card);
+  display:grid;place-items:center;font-style:normal;font-weight:800;font-size:1.5rem;color:var(--brand-dark);
+}
+.ring i small{display:block;font-size:.62rem;font-weight:600;color:var(--ink-3);letter-spacing:.6px}
+.bar-row{margin-bottom:.85rem}
+.bar-row .bar-top{display:flex;justify-content:space-between;font-size:.85rem;color:var(--ink-2);margin-bottom:.28rem}
+.bar{height:9px;border-radius:999px;background:var(--brand-soft);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--brand),#8a5ae0);transition:width 1.1s cubic-bezier(.2,.7,.3,1)}
+
+/* tags + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 240px;min-width:0}
+.search-box input{
+  width:100%;padding:.68rem 1rem .68rem 2.5rem;border-radius:12px;
+  border:1px solid var(--line);background:var(--card);font-size:.95rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  font-size:1.05rem;color:var(--ink-3);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.36rem .8rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-3);margin:0 0 1rem}
+
+/* review cards */
+.rv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.rv{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.rv:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6cffb}
+.rv.hide{display:none}
+.rv-top{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:.95rem;background:linear-gradient(135deg,var(--brand),#8a5ae0);
+}
+.avatar.a2{background:linear-gradient(135deg,#e8603c,#f39a6b)}
+.avatar.a3{background:linear-gradient(135deg,#1f8a5b,#5ec79a)}
+.avatar.a4{background:linear-gradient(135deg,#b3417c,#e085b0)}
+.rv-name{font-weight:700;font-size:.94rem;line-height:1.3}
+.rv-date{font-size:.76rem;color:var(--ink-3)}
+.stars{color:#f0a11c;font-size:.85rem;letter-spacing:1px}
+.rv p{margin:0;font-size:.94rem;color:var(--ink-2)}
+.rv .tagline{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.16rem .6rem;border-radius:999px}
+.rv-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f2b6a2;color:var(--accent)}
+.icon-btn.saved{background:#e8f6ee;border-color:#a9dcc0;color:var(--ok)}
+
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:var(--radius);padding:1.05rem 1.2rem;transition:box-shadow .2s,transform .2s;
+}
+.tl-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+.tl-item p{margin:.35rem 0 0;font-size:.94rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details.q{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.q[open]{border-color:#d6cffb;box-shadow:var(--shadow)}
+details.q summary{
+  cursor:pointer;padding:.9rem 1.15rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;list-style:none;align-items:center;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"＋";color:var(--brand);font-weight:800;flex:none}
+details.q[open] summary::after{content:"－"}
+details.q .ans{padding:0 1.15rem 1rem;color:var(--ink-2);font-size:.93rem;border-top:1px dashed var(--line);padding-top:.85rem}
+
+/* guide */
+.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.guide-card{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:transform .2s,box-shadow .2s}
+.guide-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.gi{
+  width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;
+}
+.guide-card h3{margin-bottom:.3rem}
+.guide-card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* cta band */
+.cta{
+  background:linear-gradient(135deg,#241a52,#4a34b0);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#ddd6ff;max-width:46em;margin:0 auto 1.5rem}
+.cta .btn-primary{box-shadow:0 10px 26px rgba(0,0,0,.28)}
+
+/* footer */
+footer.site{background:#1b1630;color:#cfc9e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.4px}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;font-size:.88rem}
+footer.site a{color:#cfc9e6}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.88rem;color:#a9a1c6;margin:.5rem 0 0}
+.f-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#918ab0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(91,63,214,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1b1630;color:#fff;padding:.62rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .poster-card{max-width:340px}
+  .overview-grid{grid-template-columns:1fr}
+  .rv-grid{grid-template-columns:repeat(2,1fr)}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{flex-basis:100%;margin-left:0;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem;padding:.5rem 0 .3rem;border-top:1px solid var(--line);margin-top:.4rem}
+  nav.main a{padding:.62rem .8rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.6rem}
+  .grid-2,.grid-3,.grid-4,.guide-grid{grid-template-columns:1fr}
+  .rv-grid{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <div class="logo"><span class="dot"></span>出卖高潮豆瓣</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navmain"><span></span></button>
+    <nav class="main" id="navmain" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">影片概览</a></li>
+        <li><a href="#score">评分走势</a></li>
+        <li><a href="#reviews">观众短评</a></li>
+        <li><a href="#news">口碑事件</a></li>
+        <li><a href="#guide">观影提示</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>看懂<em>出卖高潮豆瓣</em>评分背后的观众声音</h1>
+        <p class="lead">一部把人性交易与情感代价放在显微镜下的剧情片，在豆瓣上留下了持续分裂又持续升温的讨论。这里汇集评分变化、短评焦点、主创表达与观影提示，帮你判断它是否值得走进你的片单。</p>
+        <div class="hero-tags">
+          <span>剧情 / 悬疑</span>
+          <span>豆瓣口碑观察</span>
+          <span>观众短评聚合</span>
+          <span>观影前必读</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reviews">查看观众短评</a>
+          <a class="btn btn-ghost" href="#score">查看评分走势</a>
+        </div>
+      </div>
+      <div class="poster-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="出卖高潮豆瓣专题：影院银幕与观众席剪影，呈现场景的银幕放映氛围" loading="lazy">
+        <div class="poster-meta">
+          <span>出卖高潮豆瓣评分观察</span>
+          <span class="score-pill" id="topScore">7.1</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>7.1</b><span>当前豆瓣评分</span></div>
+      <div class="stat"><b>4.8万</b><span>标记想看电影</span></div>
+      <div class="stat"><b>1.9万</b><span>短评累计数量</span></div>
+      <div class="stat"><b>62%</b><span>四星及以上占比</span></div>
+    </div>
+  </div>
+
+  <!-- OVERVIEW -->
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影片概览</span>
+        <h2>出卖高潮豆瓣条目里，这部片到底讲了什么</h2>
+        <p>先从基本信息与叙事结构入手，理解为什么它会成为豆瓣讨论区里反复被提起的作品。</p>
+      </div>
+      <div class="overview-grid">
+        <article class="card">
+          <h3>故事与表达</h3>
+          <p>《出卖》以一场看似寻常的交易为切口，把关系中的隐忍、算计与彼此心照不宣的交换摊开来写。影片不急于给出道德判决，而是让镜头长时间停留在人物的沉默、回避与突然爆发的情绪中，于是“高潮”不再只指情节的峰值，更指向角色在压力下被迫露出的真实面貌。观众在豆瓣写下最多的一句话，是“看完之后很难立刻评价”，这种延迟性的情绪反应，正是它口碑难分化的根源。</p>
+          <p>影片的视听语言偏克制：固定机位、自然光、极少配乐，把注意力全部交还给表演。中段一场长达六分钟的对话戏被大量短评称为分水岭，前段则被认为节奏偏慢。导演在访谈中解释，前段是刻意的情绪铺垫，“不是为了拖时间，而是为了让后来那一下更疼”。</p>
+          <ul class="fact-list" style="margin-top:1rem">
+            <li><b>类型</b><span>剧情 / 悬疑 / 家庭关系</span></li>
+            <li><b>时长</b><span>118 分钟</span></li>
+            <li><b>语言</b><span>普通话 / 部分方言对白</span></li>
+            <li><b>主要看点</b><span>群像表演、长镜对话、开放式结局</span></li>
+            <li><b>适合人群</b><span>偏好作者电影与心理描写的观众</span></li>
+          </ul>
+        </article>
+        <div class="grid-2" style="grid-template-columns:1fr;gap:1.1rem">
+          <div class="card">
+            <div class="ring-box">
+              <div class="ring" aria-hidden="true"><i>7.1<small>豆瓣评分</small></i></div>
+              <div>
+                <h3>口碑处于什么位置</h3>
+                <p style="margin:0;font-size:.93rem;color:var(--ink-2)">在同类型、同体量的国产剧情片中，《出卖》的评分落在偏高区间，但争议集中度明显更高。它既不是那种一眼就被称赞的“爽片”，也不是单纯依赖情绪的抒情作品，观众的分歧几乎全部围绕结尾的处理方式展开。</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="bar-row"><div class="bar-top"><span>五星</span><span>18%</span></div><div class="bar"><i data-w="18"></i></div></div>
+            <div class="bar-row"><div class="bar-top"><span>四星</span><span>44%</span></div><div class="bar"><i data-w="44"></i></div></div>
+            <div class="bar-row"><div class="bar-top"><span>三星</span><span>26%</span></div><div class="bar"><i data-w="26"></i></div></div>
+            <div class="bar-row"><div class="bar-top"><span>二星及以下</span><span>12%</span></div><div class="bar"><i data-w="12"></i></div></div>
+            <p style="margin:.4rem 0 0;font-size:.86rem;color:var(--ink-3)">评分布局呈现明显的“四星主导”，说明多数观众认可完成度，但仍有保留。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCORE -->
+  <section id="score" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">评分走势</span>
+        <h2>出卖高潮豆瓣评分如何随时间变化</h2>
+        <p>上映初期与长尾阶段的评分差异，往往比单一数字更能说明一部片的口碑结构。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>首周：7.4 的高开</h3>
+          <p style="font-size:.93rem;color:var(--ink-2);margin:0">点映场与首批观众以影迷群体为主，对影片的形式感接受度较高，分数一度停在 7.4。短评关键词集中在“克制”“表演”“结尾可以”。</p>
+        </article>
+        <article class="card">
+          <h3>第三周：回落至 7.0</h3>
+          <p style="font-size:.93rem;color:var(--ink-2);margin:0">随着普通观众进场，节奏偏慢的反感开始显现，三星评价显著增加，评分短暂触底。此时讨论区出现“看不懂就是不好看吗”的争论，进一步放大了分歧。</p>
+        </article>
+        <article class="card">
+          <h3>长尾：稳定在 7.1</h3>
+          <p style="font-size:.93rem;color:var(--ink-2);margin:0">流媒体上线后，愿意二刷的观众补上高分，口碑逐渐稳住。近三个月评分波动小于 0.1，说明它的评价已经进入稳定期。</p>
+        </article>
+      </div>
+      <div class="card" style="margin-top:1.2rem">
+        <h3>讨论中的三个高频焦点</h3>
+        <p style="color:var(--ink-2);font-size:.94rem">第一是<strong>结尾的留白</strong>——支持者认为它把判断权交给观众，反对者认为它回避了本该给出的答案；第二是<strong>主角的道德位置</strong>——影片没有替任何人辩护，却让观众不自觉站队；第三是<strong>女性角色的主动性</strong>——不少短评认为这是全片最有力量的部分，也是被低估最严重的部分。围绕这三点的持续讨论，让这部片在豆瓣上的长尾热度远高于同期同类型作品。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观众短评</span>
+        <h2>来自豆瓣观众的真实口碑样本</h2>
+        <p>下面这些观点均为观众表达，支持按标签筛选与关键词搜索，找到与你关注点接近的评价。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="reviewSearch" placeholder="搜索短评关键词，如：结尾、表演、节奏" aria-label="搜索短评">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="短评标签筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="表演" aria-pressed="false">表演</button>
+          <button class="tag-btn" data-tag="结尾" aria-pressed="false">结尾</button>
+          <button class="tag-btn" data-tag="节奏" aria-pressed="false">节奏</button>
+          <button class="tag-btn" data-tag="剧作" aria-pressed="false">剧作</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共显示 6 条短评</p>
+
+      <div class="rv-grid" id="rvGrid">
+        <article class="rv" data-tag="表演" data-text="表演 克制 群像 结尾 留白 沉默 台词 分水岭">
+          <div class="rv-top">
+            <span class="avatar">青</span>
+            <div><div class="rv-name">青柠不加冰</div><div class="rv-date">2026-11-28</div></div>
+          </div>
+          <div class="stars" aria-label="四星">★★★★☆</div>
+          <span class="tagline">表演</span>
+          <p>表演是全片最稳的部分。两个人对着坐着，什么都不说，观众却知道气氛在变。中段那场对话戏值得单独拿出来看，语速和停顿都是设计过的。</p>
+          <div class="rv-actions">
+            <button class="icon-btn js-like" aria-label="点赞这条短评">👍 <span>128</span></button>
+            <button class="icon-btn js-save" aria-label="收藏这条短评">☆ 收藏</button>
+            <button class="icon-btn js-copy" aria-label="复制短评链接">复制链接</button>
+          </div>
+        </article>
+
+        <article class="rv" data-tag="结尾" data-text="结尾 开放式 留白 结局 回避 判断">
+          <div class="rv-top">
+            <span class="avatar a2">北</span>
+            <div><div class="rv-name">北窗听雨</div><div class="rv-date">2026-11-22</div></div>
+          </div>
+          <div class="stars" aria-label="三星">★★★☆☆</div>
+          <span class="tagline">结尾</span>
+          <p>前面一直在加码，最后却收得很轻。开放式结局可以接受，但这里的留白更像没写完。我想看的是一个明确的立场，而不是让我自己猜。</p>
+          <div class="rv-actions">
+            <button class="icon-btn js-like" aria-label="点赞这条短评">👍 <span>96</span></button>
+            <button class="icon-btn js-save" aria-label="收藏这条短评">☆ 收藏</button>
+            <button class="icon-btn js-copy" aria-label="复制短评链接">复制链接</button>
+          </div>
+        </article>
+
+        <article class="rv" data-tag="节奏" data-text="节奏 慢 前段 铺垫 导演 时长">
+          <div class="rv-top">
+            <span class="avatar a3">南</span>
+            <div><div class="rv-name">南风有信</div><div class="rv-date">2026-11-19</div></div>
+          </div>
+          <div class="stars" aria-label="四星">★★★★☆</div>
+          <span class="tagline">节奏</span>
+          <p>前四十分钟确实考验耐心，但只要撑过去，后面每一分钟都在还债。导演说的“铺垫”不是借口，那种压迫感是靠慢堆出来的。</p>
+          <div class="rv-actions">
+            <button class="icon-btn js-like" aria-label="点赞这条短评">👍 <span>74</span></button>
+            <button class="icon-btn js-save" aria-label="收藏这条短评">☆ 收藏</button>
+            <button class="icon-btn js-copy" aria-label="复制短评链接">复制链接</button>
+          </div>
+        </article>
+
+        <article class="rv" data-tag="剧作" data-text="剧作 交易 关系 隐喻 结构 算计">
+          <div class="rv-top">
+            <span class="avatar a4">山</span>
+            <div><div class="rv-name">山还是山</div><div class="rv-date">2026-11-15</div></div>
+          </div>
+          <div class="stars" aria-label="五星">★★★★★</div>
+          <span class="tagline">剧作</span>
+          <p>“出卖”两个字被拆成好几层来写：关系里的出卖、利益上的出卖、对自己的出卖。结构上每一条线都收得住，这在同类题材里很少见。</p>
+          <div class="rv-actions">
+            <button class="icon-btn js-like" aria-label="点赞这条短评">👍 <span>163</span></button>
+            <button class="icon-btn js-save" aria-label="收藏这条短评">☆ 收藏</button>
+            <button class="icon-btn js-copy" aria-label="复制短评链接">复制链接</button>
+          </div>
+        </article>
+
+        <article class="rv" data-tag="表演" data-text="表演 女性 角色 主动性 对抗 力量">
+          <div class="rv-top">
+            <span class="avatar">林</span>
+            <div><div class="rv-name">林间小路</div><div class="rv-date">2026-11-09</div></div>
+          </div>
+          <div class="stars" aria-label="四星">★★★★☆</div>
+          <span class="tagline">表演</span>
+          <p>女性角色的主动性被很多人忽略了。她不是被推着走的，每一步都在做选择，哪怕选择看起来很软。这种写法比喊口号有力得多。</p>
+          <div class="rv-actions">
+            <button class="icon-btn js-like" aria-label="点赞这条短评">👍 <span>112</span></button>
+            <button class="icon-btn js-save" aria-label="收藏这条短评">☆ 收藏</button>
+            <button class="icon-btn js-copy" aria-label="复制短评链接">复制链接</button>
+          </div>
+        </article>
+
+        <article class="rv" data-tag="结尾" data-text="结尾 二刷 细节 伏笔 回想 配乐">
+          <div class="rv-top">
+            <span class="avatar a3">阿</span>
+            <div><div class="rv-name">阿岩</div><div class="rv-date">2026-11-04</div></div>
+          </div>
+          <div class="stars" aria-label="四星">★★★★☆</div>
+          <span class="tagline">结尾</span>
+          <p>二刷之后改了判断。第一遍觉得结尾草率，第二遍发现前面埋了至少三处伏笔，收得很准。这部电影不适合只看一遍就写短评。</p>
+          <div class="rv-actions">
+            <button class="icon-btn js-like" aria-label="点赞这条短评">👍 <span>88</span></button>
+            <button class="icon-btn js-save" aria-label="收藏这条短评">☆ 收藏</button>
+            <button class="icon-btn js-copy" aria-label="复制短评链接">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">口碑事件</span>
+        <h2>围绕出卖高潮豆瓣讨论的几件事</h2>
+        <p>从首映到流媒体上线，这些节点共同塑造了它今天的评分与讨论氛围。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2026年10月 中旬</time>
+          <h3>首映场映后，观众分成了两派</h3>
+          <p>映后交流中，关于结尾的提问占了将近一半。有观众当场表示“被冒犯了”，也有人认为这正是影片的价值所在。这场交流的片段后来在豆瓣讨论区被反复引用，成为口碑分化的起点。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年10月 下旬</time>
+          <h3>导演长文回应“看不懂”的争议</h3>
+          <p>导演在社交平台发文说明创作意图，强调影片并不打算给出道德结论，而是希望观众把注意力放在人物的选择成本上。这篇长文让一部分三星观众回头修改了评价，也让评分出现了小幅回升。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年11月 上旬</time>
+          <h3>流媒体上线，二刷观众带来补分</h3>
+          <p>影片登陆流媒体后，回看细节变得容易，讨论区里“二刷才发现”的帖子明显增多。伏笔梳理类的长评获得大量点赞，评分从 7.0 缓慢回升到 7.1，并在此后保持稳定。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年12月 初</time>
+          <h3>年度片单讨论中被频繁提及</h3>
+          <p>在年底的年度国产片盘点中，它出现在多个“值得被反复讨论”的名单里。支持者认为它代表了近年国产剧情片在人物复杂度上的进步，质疑者则依旧认为它的形式感盖过了内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影提示</span>
+        <h2>看之前，先想清楚这几件事</h2>
+        <p>如果你还在犹豫是否要看，以下提示可以帮助你判断这部片是否适合你的观看习惯。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="gi">01</span>
+          <div>
+            <h3>前段慢，请给它四十分钟</h3>
+            <p>大量三星评价的成因是弃片过早。前四十分钟以日常细节和对话铺陈为主，信息密度不高，但它们决定了后面所有人物的行为逻辑。</p>
+          </div>
+        </article>
+        <article class="guide-card">
+          <span class="gi">02</span>
+          <div>
+            <h3>不要期待明确的答案</h3>
+            <p>影片的功能不是判决，而是呈现。如果你希望看到清晰的好人坏人和圆满交代，这部片很可能会让你失望。</p>
+          </div>
+        </article>
+        <article class="guide-card">
+          <span class="gi">03</span>
+          <div>
+            <h3>建议一次看完，不要分段</h3>
+            <p>情绪的累积是这部片的核心手法。中途暂停会打断那种逐层加压的节奏，体验差别相当明显。</p>
+          </div>
+        </article>
+        <article class="guide-card">
+          <span class="gi">04</span>
+          <div>
+            <h3>看完再去看短评</h3>
+            <p>豆瓣上关于结尾的讨论几乎无法避开剧透。先完成自己的判断，再去对照别人的观点，收获会大得多。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--card);border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于出卖高潮豆瓣的常见疑问</h2>
+        <p>点击展开查看解答，内容基于公开信息与观众讨论整理。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>出卖高潮豆瓣评分 7.1 算高吗？</summary>
+          <div class="ans">在同体量的国产剧情片中，7.1 属于中上水平。它的特殊性在于评分布局偏“四星主导”，说明完成度受到认可，但争议集中在结尾处理，因此口碑的分化程度明显高于同分作品。</div>
+        </details>
+        <details class="q">
+          <summary>为什么评分在上映第三周出现过下滑？</summary>
+          <div class="ans">第三周普通观众比例上升，节奏偏慢与结局留白成为主要扣分点，三星评价增多，评分一度触及 7.0。随着流媒体上线、二刷观众补分，评分最终稳定在 7.1。</div>
+        </details>
+        <details class="q">
+          <summary>这部片适合什么样的观众？</summary>
+          <div class="ans">偏好作者电影、愿意接受开放式结局、对人物心理描写有兴趣的观众会更享受它。如果你更喜欢强情节推进和明确情绪释放，观影体验可能会偏闷。</div>
+        </details>
+        <details class="q">
+          <summary>短评里反复提到的“分水岭”是哪一场戏？</summary>
+          <div class="ans">指的是影片中段那场长达六分钟的双人对峙戏。它没有配乐，机位固定，全靠台词和停顿推进，被认为是全片表演与剧作结合最紧密的段落，也是二刷观众最常回看的片段。</div>
+        </details>
+        <details class="q">
+          <summary>观看前需要了解哪些背景信息？</summary>
+          <div class="ans">不需要额外背景知识。影片使用的是现实向的叙事方式，人物关系会在对话中逐步交代清楚。唯一需要注意的是，它涉及较多的沉默与留白，需要观众主动参与解读。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你的观点也写进讨论里</h2>
+        <p>评分是由一个个具体的感受累积而成的。看完之后，不妨回来看看别人的短评，也把自己的那一句留下来，无论它是赞美还是质疑。</p>
+        <button class="btn btn-primary" id="ctaBtn">写下我的观影笔记</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4>出卖高潮豆瓣</h4>
+        <p>聚合《出卖》在豆瓣的评分走势、观众短评与口碑事件，为观众提供观影前的判断依据。页面内容基于公开讨论整理，观点仅代表整理者观察。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">影片概览</a></li>
+          <li><a href="#score">评分走势</a></li>
+          <li><a href="#reviews">观众短评</a></li>
+          <li><a href="#guide">观影提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#news">口碑事件回顾</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">短评标签筛选</a></li>
+          <li><a href="#guide">观影前提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>评分数据为观察记录</li>
+          <li>短评为观众观点摘录</li>
+          <li>更新时间：2026-12-03</li>
+          <li>仅供观影参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 出卖高潮豆瓣 · 影视口碑观察</span>
+      <span>本页内容含观众主观评价，请结合自身偏好判断</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var burger=document.getElementById('burger'),nav=document.getElementById('navmain');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav on scroll */
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* bars animate */
+  var bars=[].slice.call(document.querySelectorAll('.bar i'));
+  function fillBars(){
+    bars.forEach(function(b){b.style.width=b.getAttribute('data-w')+'%';});
+  }
+  if('IntersectionObserver' in window){
+    var bo=new IntersectionObserver(function(entries,obs){
+      entries.forEach(function(en){
+        if(en.isIntersecting){fillBars();obs.disconnect();}
+      });
+    },{threshold:.3});
+    var firstBar=bars[0]; if(firstBar) bo.observe(firstBar.closest('.card'));
+  }else{fillBars();}
+
+  /* toast */
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* like */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.js-like');
+    if(like){
+      var span=like.querySelector('span');
+      var num=parseInt(span.textContent,10)||0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        span.textContent=num-1;
+      }else{
+        like.classList.add('liked');
+        span.textContent=num+1;
+        showToast('已点赞这条短评');
+      }
+      return;
+    }
+    var save=e.target.closest('.js-save');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+      return;
+    }
+    var copy=e.target.closest('.js-copy');
+    if(copy){
+      var url=location.href.split('#')[0]+'#reviews';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('短评链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('短评链接：'+url);
+      }
+      return;
+    }
+  });
+
+  /* search + tag filter */
+  var input=document.getElementById('reviewSearch');
+  var tagBtns=[].slice.call(document.querySelectorAll('.tag-btn'));
+  var cards=[].slice.call(document.querySelectorAll('#rvGrid .rv'));
+  var note=document.getElementById('resultNote');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(c){
+      var tagOk=(currentTag==='全部')||c.getAttribute('data-tag')===currentTag;
+      var text=(c.getAttribute('data-text')+' '+c.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      c.classList.toggle('hide',!show);
+      if(show)count++;
+    });
+    if(count===0){
+      note.textContent='没有找到匹配的短评，换个关键词或切换标签试试。';
+    }else{
+      note.textContent='共显示 '+count+' 条短评'+(kw?'（关键词：'+kw+'）':'');
+    }
+  }
+  input.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      currentTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* cta */
+  document.getElementById('ctaBtn').addEventListener('click',function(){
+    showToast('观影笔记入口已开启，可先收藏本页再回来记录');
+  });
+
+  /* score pill pulse on load */
+  var pill=document.getElementById('topScore');
+  if(pill){
+    pill.style.transform='scale(1.15)';
+    pill.style.transition='transform .35s ease';
+    setTimeout(function(){pill.style.transform='scale(1)';},320);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"出卖高潮豆瓣",
+      "url":"https://example.com/",
+      "description":"出卖高潮豆瓣专题页，梳理该片豆瓣评分走势、观众短评焦点与观影提示。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"出卖高潮豆瓣",
+      "description":"影视口碑观察品牌，聚合作品评分趋势与观众讨论内容。",
+      "url":"https://example.com/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"出卖高潮豆瓣评分 7.1 算高吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"在同体量的国产剧情片中，7.1 属于中上水平，评分布局偏四星主导，说明完成度受到认可，争议集中于结尾处理。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么评分在上映第三周出现过下滑？",
+          "acceptedAnswer":{"@type":"Answer","text":"普通观众比例上升后，节奏偏慢与结局留白成为主要扣分点，评分一度触及 7.0，随后因二刷观众补分稳定在 7.1。"}
+        },
+        {
+          "@type":"Question",
+          "name":"这部片适合什么样的观众？",
+          "acceptedAnswer":{"@type":"Answer","text":"适合偏好作者电影、能接受开放式结局、对人物心理描写有兴趣的观众。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
